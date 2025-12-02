@@ -1,0 +1,2 @@
+# malikaxon-loyiha
+loyihalar
